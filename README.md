@@ -1,4 +1,4 @@
-# Tropa-de-Elite-Estruturacao-de-Dados
+# Tropa de elite - Estruturação de Dados
 Alunos:
 Daniel Varela
 Endrik Thibes
