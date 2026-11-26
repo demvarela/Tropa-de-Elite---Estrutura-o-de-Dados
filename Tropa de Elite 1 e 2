@@ -1,0 +1,1948 @@
+Interações entre personagens de Tropa de Elite 1 e Tropa de Elite 2
+
+Cada evento começa com uma linha na ordem: personagem1 personagem2 sinal ambiente
+
+personagem1: identificador do primeiro personagem envolvido na interação
+personagem2: identificador do segundo personagem envolvido na interação
+sinal: positiva (+), negativa (-), neutra (0) ou incerta (?)
+ambiente: local ou contexto em que a interação acontece
+
+Abaixo de cada linha estão a localização na obra, a descrição da cena, a justificativa do sinal e as observações.
+Os tempos (min:seg) são aproximados. Versões assistidas: Tropa de Elite 1 na Netflix e Tropa de Elite 2 no Globoplay.
+
+
+TROPA DE ELITE 1
+
+Evento 1
+Marcinho Bihop 0 Favela
+Localização na obra: Tropa de Elite 1, de 3:58 a 4:10
+Descrição: Aviso de que policiais estão subindo, resposta e ordem sobre o arrego.
+Justificativa do sinal: Troca de informação e instrução.
+Observações: Identificação dos dois personagens pelos nomes citados nas falas; imagem não conferida.
+
+Evento 2
+Neto Mathias ? Favela
+Localização na obra: Tropa de Elite 1, de 5:01 a 6:08
+Descrição: Neto e Mathias observam os policiais pela mira; após o disparo há cobrança sobre o alvo.
+Justificativa do sinal: Os dois trabalham juntos, mas depois do tiro há cobrança.
+Observações: Atribuição de parte das falas inferida.
+
+Evento 3
+Oliveira PolicialSaudaOliveira 0 Favela
+Localização na obra: Tropa de Elite 1, de 5:23 a 5:25
+Descrição: Alguém cumprimenta Oliveira.
+Justificativa do sinal: Cumprimento.
+Observações: Nenhuma.
+
+Evento 4
+JovemAbordado PolicialAbordagem - Favela
+Localização na obra: Tropa de Elite 1, de 5:26 a 5:37
+Descrição: Policial aborda um jovem.
+Observações: Nenhuma.
+
+Evento 5
+Neto Mathias + Favela
+Localização na obra: Tropa de Elite 1, de 6:20 a 7:12
+Descrição: Os dois fogem e enfrentam o tiroteio juntos.
+Justificativa do sinal: Cooperação em combate.
+Observações: Nenhuma.
+
+Evento 6
+Neto TraficantePerseguidor - Favela
+Localização na obra: Tropa de Elite 1, de 6:30 a 6:46
+Descrição: Traficante persegue e ataca Neto.
+Justificativa do sinal: Confronto armado.
+Observações: Nenhuma.
+
+Evento 7
+Mathias TraficantePerseguidor - Favela
+Localização na obra: Tropa de Elite 1, de 6:30 a 6:46
+Descrição: Traficante persegue e ataca Mathias.
+Justificativa do sinal: Confronto armado.
+Observações: Nenhuma.
+
+Evento 8
+Nascimento PolicialConheceBabilonia 0 Viatura
+Localização na obra: Tropa de Elite 1, de 7:32 a 7:35
+Descrição: Pergunta sobre o Babilônia respondida ao 01.
+Justificativa do sinal: Troca informativa ou protocolar, sem apoio nem conflito.
+Observações: 01 inferido como Nascimento.
+
+Evento 9
+Nascimento Tatu 0 Favela
+Localização na obra: Tropa de Elite 1, de 7:36 a 7:40
+Descrição: Ordem para Tatu puxar a ponta.
+Justificativa do sinal: Troca informativa ou protocolar, sem apoio nem conflito.
+Observações: Autor inferido.
+
+Evento 10
+Rosane Nascimento + Telefone
+Localização na obra: Tropa de Elite 1, de 9:10 a 9:35
+Descrição: Ligação afetuosa sobre o coração do bebe.
+Justificativa do sinal: Há apoio, cooperação ou afeto entre os dois.
+Observações: Interlocutores inferidos.
+
+Evento 11
+Nascimento PolicialMira 0 Favela
+Localização na obra: Tropa de Elite 1, de 9:41 a 10:10
+Descrição: Policial avisa a mira e ouve o desabafo do capitão contra a PM.
+Justificativa do sinal: Informativa. revisto em segunda passagem, capitão e Nascimento.
+Observações: Nenhuma.
+
+Evento 12
+PatraoPecas Pompeu 0 Rua
+Localização na obra: Tropa de Elite 1, de 9:49 a 9:55
+Descrição: Conversa com Pompeu sobre peças.
+Justificativa do sinal: Negociação.
+Observações: Nenhuma.
+
+Evento 13
+Nascimento Policial14BOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 10:18 a 10:32
+Descrição: Capitão confirma o alvo com o 14 e autoriza o disparo.
+Justificativa do sinal: Coordenação.
+Observações: Nenhuma.
+
+Evento 14
+Nascimento Rosane - CasaNascimento
+Localização na obra: Tropa de Elite 1, de 11:38 a 12:24
+Descrição: Discussão sobre saída cedo e gravidez.
+Justificativa do sinal: Conflito no casal.
+Observações: Nenhuma.
+
+Evento 15
+Neto OficialBoasVindas 0 Quartel
+Localização na obra: Tropa de Elite 1, de 12:59 a 13:20
+Descrição: Oficial recebe o aspirante Neto.
+Justificativa do sinal: Boas-vindas protocolares.
+Observações: Nenhuma.
+
+Evento 16
+Mathias OficialBoasVindas 0 Quartel
+Localização na obra: Tropa de Elite 1, de 12:59 a 13:20
+Descrição: Oficial recebe o aspirante Mathias.
+Justificativa do sinal: Boas-vindas protocolares.
+Observações: Nenhuma.
+
+Evento 17
+Fabio Neto 0 Oficina
+Localização na obra: Tropa de Elite 1, de 13:44 a 13:58
+Descrição: Aspirante Neto é alocado na oficina e reclama.
+Justificativa do sinal: Ordem de serviço.
+Observações: Identidade de Fábio inferida pela função.
+
+Evento 18
+PolicialOficina Tiao 0 Oficina
+Localização na obra: Tropa de Elite 1, de 14:10 a 14:31
+Descrição: Conversa com Tião sobre peças.
+Justificativa do sinal: Trâmite.
+Observações: Nenhuma.
+
+Evento 19
+Neto OficialCobraViatura ? Oficina
+Localização na obra: Tropa de Elite 1, de 14:33 a 14:46
+Descrição: Cobrança ao aspirante para ter a viatura no mesmo dia.
+Justificativa do sinal: É uma cobrança de prazo, que pode ser hostil ou só uma ordem de serviço.
+Observações: Nenhuma.
+
+Evento 20
+Mathias OficialApresentaMathias 0 Quartel
+Localização na obra: Tropa de Elite 1, de 15:09 a 15:24
+Descrição: Oficial apresenta Mathias.
+Justificativa do sinal: Apresentação.
+Observações: Nenhuma.
+
+Evento 21
+CaboBruno Mathias 0 Quartel
+Localização na obra: Tropa de Elite 1, de 15:09 a 15:24
+Descrição: Mathias é apresentado ao cabo Bruno.
+Justificativa do sinal: Apresentação.
+Observações: Nenhuma.
+
+Evento 22
+Machado Mathias 0 Quartel
+Localização na obra: Tropa de Elite 1, de 15:09 a 15:24
+Descrição: Mathias é apresentado ao soldado Machado.
+Justificativa do sinal: Apresentação.
+Observações: Nenhuma.
+
+Evento 23
+Maria Mathias + Faculdade
+Localização na obra: Tropa de Elite 1, de 16:23 a 16:38
+Descrição: Mathias chega a aula, entra no grupo e Maria se apresenta.
+Justificativa do sinal: Acolhimento.
+Observações: Autoria de parte das falas inferida.
+
+Evento 24
+Nascimento CoronelBOPE - QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 17:15 a 17:33
+Descrição: Nascimento contesta a operação e o coronel o repreende.
+Justificativa do sinal: Confronto.
+Observações: Nenhuma.
+
+Evento 25
+Neto Mathias + Residencia
+Localização na obra: Tropa de Elite 1, de 18:09 a 18:38
+Descrição: Conversa sobre estudo, carro e risco de subir a favela.
+Justificativa do sinal: Convívio e preocupação.
+Observações: Interlocutor inferido pela imagem.
+
+Evento 26
+Maria Mathias + ONG
+Localização na obra: Tropa de Elite 1, de 19:16 a 19:50
+Descrição: Maria recebe Mathias na ONG.
+Justificativa do sinal: Recepção cordial.
+Observações: Nenhuma.
+
+Evento 27
+Rose Mathias 0 ONG
+Localização na obra: Tropa de Elite 1, de 19:19 a 19:24
+Descrição: Apresentação entre Rose e Mathias.
+Justificativa do sinal: Cumprimento.
+Observações: Imagem conferida só em parte.
+
+Evento 28
+Eliana Mathias 0 ONG
+Localização na obra: Tropa de Elite 1, de 19:19 a 19:24
+Descrição: Apresentação entre Eliana e Mathias.
+Justificativa do sinal: Cumprimento.
+Observações: Imagem conferida só em parte.
+
+Evento 29
+Maria Rose + ONG
+Localização na obra: Tropa de Elite 1, de 19:26 a 19:33
+Descrição: Brincadeira de Maria com Rose.
+Justificativa do sinal: Tom amistoso.
+Observações: Nenhuma.
+
+Evento 30
+Rodrigues Mathias 0 ONG
+Localização na obra: Tropa de Elite 1, de 19:43 a 20:00
+Descrição: Mathias é apresentado a Rodrigues, que oferece material de campanha.
+Justificativa do sinal: Troca cordial sem apoio claro.
+Observações: Autoria da oferta inferida.
+
+Evento 31
+Maria Romerito + ONG
+Localização na obra: Tropa de Elite 1, de 20:12 a 20:32
+Descrição: Madrinha combina que o garoto estude.
+Justificativa do sinal: Cuidado.
+Observações: Identidade da madrinha inferida.
+
+Evento 32
+Mathias Roberta + GrupoDeEstudo
+Localização na obra: Tropa de Elite 1, de 20:49 a 21:35
+Descrição: Grupo de estudo discute Foucault; Roberta elogia.
+Justificativa do sinal: Cooperação.
+Observações: Nenhuma.
+
+Evento 33
+Edu Mathias 0 GrupoDeEstudo
+Localização na obra: Tropa de Elite 1, de 21:20 a 21:27
+Descrição: Edu oferece cigarro de maconha e Mathias recusa.
+Justificativa do sinal: Oferta e recusa sem conflito.
+Observações: Nenhuma.
+
+Evento 34
+Maria Roberta 0 GrupoDeEstudo
+Localização na obra: Tropa de Elite 1, de 21:27 a 21:30
+Descrição: Maria pede a vez a Roberta.
+Justificativa do sinal: Pedido simples.
+Observações: Imagem de Maria.
+
+Evento 35
+Maria Edu ? GrupoDeEstudo
+Localização na obra: Tropa de Elite 1, de 21:35 a 21:41
+Descrição: Maria cobra a resenha de Edu.
+Justificativa do sinal: Maria cobra a resenha, mas não dá para saber se é uma bronca ou um pedido normal.
+Observações: Nenhuma.
+
+Evento 36
+Maria Romerito + ONG
+Localização na obra: Tropa de Elite 1, de 22:00 a 23:04
+Descrição: Maria cuida do estudo e da visão de Romerito.
+Justificativa do sinal: Apoio.
+Observações: Nenhuma.
+
+Evento 37
+Mathias Romerito + ONG
+Localização na obra: Tropa de Elite 1, de 22:15 a 22:50
+Descrição: Mathias testa a visão de Romerito.
+Justificativa do sinal: Cuidado.
+Observações: Nenhuma.
+
+Evento 38
+Maria Mathias + Favela
+Localização na obra: Tropa de Elite 1, de 22:38 a 23:50
+Descrição: Mathias aponta o problema de visão e se oferece para levar o garoto ao exame.
+Justificativa do sinal: Apoio e cooperação.
+Observações: Nenhuma.
+
+Evento 39
+Maria Tim + Favela
+Localização na obra: Tropa de Elite 1, de 23:05 a 23:11
+Descrição: Tim conta que passou na prova.
+Justificativa do sinal: Apoio e comemoração.
+Observações: Nenhuma.
+
+Evento 40
+Edu Baiano + Favela
+Localização na obra: Tropa de Elite 1, de 24:05 a 24:10
+Descrição: Edu e Baiano se cumprimentam.
+Justificativa do sinal: Cordialidade.
+Observações: Nenhuma.
+
+Evento 41
+Baiano Galego 0 Favela
+Localização na obra: Tropa de Elite 1, de 24:20 a 24:32
+Descrição: Baiano fala com Galego.
+Justificativa do sinal: Trâmite.
+Observações: Nenhuma.
+
+Evento 42
+Edu RapazSaudaEdu + Favela
+Localização na obra: Tropa de Elite 1, de 24:52 a 24:54
+Descrição: Rapaz cumprimenta Edu.
+Justificativa do sinal: Cumprimento.
+Observações: Nenhuma.
+
+Evento 43
+BrunoFavela Edu + Favela
+Localização na obra: Tropa de Elite 1, de 24:55 a 25:00
+Descrição: Edu cumprimenta Bruno.
+Justificativa do sinal: Cumprimento.
+Observações: Nenhuma.
+
+Evento 44
+Edu Alceu 0 Faculdade
+Localização na obra: Tropa de Elite 1, de 25:07 a 25:45
+Descrição: Entrega de dinheiro e combinação sobre drogas.
+Justificativa do sinal: Transação.
+Observações: Interlocutores inferidos pela fala.
+
+Evento 45
+Edu Paty 0 Favela
+Localização na obra: Tropa de Elite 1, de 25:13 a 25:20
+Descrição: Edu fala com Paty.
+Justificativa do sinal: Conversa breve.
+Observações: Nenhuma.
+
+Evento 46
+Nascimento Carvalho - QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 26:07 a 26:38
+Descrição: Nascimento contesta a rota e Carvalho impõe a ordem.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 47
+Nascimento RapazEstudante - Favela
+Localização na obra: Tropa de Elite 1, de 28:50 a 30:47
+Descrição: Capitão agride e interroga um estudante.
+Justificativa do sinal: Violência.
+Observações: Capitão identificado pela imagem.
+
+Evento 48
+Nascimento PolicialPerguntaCapitao 0 Favela
+Localização na obra: Tropa de Elite 1, de 28:50 a 28:55
+Descrição: Policial pergunta se o capitão está bem.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 49
+Nascimento Policial07BOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 30:18 a 30:25
+Descrição: Nascimento da ordem ao 07.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 50
+Nascimento Policial04BOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 30:39 a 30:47
+Descrição: Nascimento da ordem ao 04.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 51
+Gusmao Maria + Faculdade
+Localização na obra: Tropa de Elite 1, de 31:29 a 31:53
+Descrição: Professor elogia a apresentação de Maria.
+Justificativa do sinal: Apoio.
+Observações: Nenhuma.
+
+Evento 52
+Gusmao Mathias 0 Faculdade
+Localização na obra: Tropa de Elite 1, de 33:15 a 34:10
+Descrição: Professor concede e garante a palavra a Mathias.
+Justificativa do sinal: Mediação.
+Observações: Nenhuma.
+
+Evento 53
+Maria Mathias - Faculdade
+Localização na obra: Tropa de Elite 1, de 33:44 a 33:55
+Descrição: Maria discorda de Mathias sobre a polícia.
+Justificativa do sinal: Oposição.
+Observações: Nenhuma.
+
+Evento 54
+Nascimento Regiane - QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 34:55 a 35:50
+Descrição: Regiane pede para enterrar o filho e responsabiliza a polícia.
+Justificativa do sinal: Acusação. Sinal revisável.
+Observações: Nenhuma.
+
+Evento 55
+Neto Tiao - Oficina
+Localização na obra: Tropa de Elite 1, de 35:58 a 37:20
+Descrição: Neto e Tião discutem peças e motor trocado.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 56
+MecanicoSemNome Neto - Oficina
+Localização na obra: Tropa de Elite 1, de 36:00 a 37:20
+Descrição: Segundo mecânico zomba de Neto.
+Justificativa do sinal: Deboche.
+Observações: Nenhuma.
+
+Evento 57
+Neto Oliveira 0 Quartel
+Localização na obra: Tropa de Elite 1, de 37:34 a 38:17
+Descrição: Neto relata problema e peças a um capitão, que o dispensa.
+Justificativa do sinal: Trâmite de serviço.
+Observações: Oliveira reconhecido pela imagem, conferir.
+
+Evento 58
+Neto PolicialConviteEsquema 0 Quartel
+Localização na obra: Tropa de Elite 1, de 38:27 a 38:40
+Descrição: Convite para Neto entrar no esquema.
+Observações: Nenhuma.
+
+Evento 59
+CapitaoCobrador ComercianteCobrado - Rua
+Localização na obra: Tropa de Elite 1, de 38:59 a 39:34
+Descrição: Capitão exige pagamento de comerciante.
+Justificativa do sinal: Extorsão.
+Observações: Nenhuma.
+
+Evento 60
+CapitaoCobrador Neto 0 Rua
+Localização na obra: Tropa de Elite 1, de 39:30 a 39:34
+Descrição: Capitão chama Neto para sair.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 61
+ComercianteMultado PolicialMultas - Rua
+Localização na obra: Tropa de Elite 1, de 39:45 a 40:15
+Descrição: Comerciante reclama das multas ao policial.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 62
+Fabio Marimbondo - Rua
+Localização na obra: Tropa de Elite 1, de 40:30 a 40:42
+Descrição: Fábio aborda Marimbondo aos gritos.
+Justificativa do sinal: Confronto.
+Observações: Fábio inferido.
+
+Evento 63
+Ademar Fabio - Rua
+Localização na obra: Tropa de Elite 1, de 40:30 a 40:47
+Descrição: Disputa sobre reboque na oficina de Ademar.
+Justificativa do sinal: Conflito.
+Observações: Ademar inferido.
+
+Evento 64
+Fabio Neto 0 Rua
+Localização na obra: Tropa de Elite 1, de 40:48 a 41:40
+Descrição: Neto cobra as peças e Fábio explica o esquema.
+Justificativa do sinal: Troca de informação e cobrança.
+Observações: Nenhuma.
+
+Evento 65
+Fabio Oliveira - Telefone
+Localização na obra: Tropa de Elite 1, de 40:51 a 41:15
+Descrição: Disputa por telefone sobre a área do reboque.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 66
+Neto Paulo - Quartel
+Localização na obra: Tropa de Elite 1, de 41:48 a 41:50
+Descrição: Neto reage a Paulo.
+Justificativa do sinal: Reprovação.
+Observações: Nenhuma.
+
+Evento 67
+Paulo Rocha - Quartel
+Localização na obra: Tropa de Elite 1, de 41:51 a 42:58
+Descrição: Sargento condiciona as férias de Paulo a um favor.
+Justificativa do sinal: Pressão e humilhação.
+Observações: Nenhuma.
+
+Evento 68
+Pantoja Rocha 0 Quartel
+Localização na obra: Tropa de Elite 1, de 42:48 a 42:52
+Descrição: Rocha pergunta algo a Pantoja.
+Justificativa do sinal: Conversa breve.
+Observações: Nenhuma.
+
+Evento 69
+Neto SuperiorDenuncia - Quartel
+Localização na obra: Tropa de Elite 1, de 43:00 a 43:20
+Descrição: Superior dispensa a denúncia de suborno feita por Neto.
+Justificativa do sinal: Rejeição.
+Observações: Nenhuma.
+
+Evento 70
+Rosane Nascimento + Rua
+Localização na obra: Tropa de Elite 1, de 43:32 a 44:17
+Descrição: Companheira ampara Nascimento durante mal-estar.
+Justificativa do sinal: Apoio. não é a estudante Maria.
+Observações: Legenda a chama de MARIA, conferir nome.
+
+Evento 71
+Madeira Nascimento - ConsultorioMedico
+Localização na obra: Tropa de Elite 1, de 44:26 a 44:57
+Descrição: Nascimento rejeita o encaminhamento do médico.
+Justificativa do sinal: Discordância.
+Observações: Nenhuma.
+
+Evento 72
+Estevao Otavio - Quartel
+Localização na obra: Tropa de Elite 1, de 45:32 a 45:45
+Descrição: Estêvão defende o relatório diante do coronel.
+Justificativa do sinal: Oposição.
+Observações: Nenhuma.
+
+Evento 73
+Mathias Otavio - Quartel
+Localização na obra: Tropa de Elite 1, de 45:32 a 47:11
+Descrição: Coronel Otavio repreende Mathias e manda refazer o relatório.
+Justificativa do sinal: Hostilidade.
+Observações: Nenhuma.
+
+Evento 74
+Fabio Otavio - Quartel
+Localização na obra: Tropa de Elite 1, de 46:09 a 46:55
+Descrição: Coronel cobra Fábio sobre corpos.
+Justificativa do sinal: Cobrança hostil.
+Observações: Nenhuma.
+
+Evento 75
+Nascimento Psiquiatra 0 ConsultorioPsiquiatrico
+Localização na obra: Tropa de Elite 1, de 47:20 a 48:25
+Descrição: Consulta de Nascimento com a psiquiatra.
+Justificativa do sinal: Conversa profissional.
+Observações: Nenhuma.
+
+Evento 76
+CoronelBOPE Nascimento - QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 48:30 a 48:48
+Descrição: Coronel adia a substituição e impõe a missão a Nascimento.
+Justificativa do sinal: Imposição.
+Observações: Coronel inferido como o do BOPE.
+
+Evento 77
+Mathias Neto + Quartel
+Localização na obra: Tropa de Elite 1, de 49:02 a 49:17
+Descrição: Neto chama Mathias para explicar um plano.
+Justificativa do sinal: Parceria.
+Observações: Nenhuma.
+
+Evento 78
+Fabio Mathias - Boate
+Localização na obra: Tropa de Elite 1, de 49:20 a 50:50
+Descrição: Fábio se irrita com Mathias sobre o plano.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 79
+Fabio Neto - Boate
+Localização na obra: Tropa de Elite 1, de 49:20 a 50:50
+Descrição: Fábio se irrita com Neto sobre o plano.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 80
+Mathias Neto ? Boate
+Localização na obra: Tropa de Elite 1, de 50:52 a 50:58
+Descrição: Neto pressiona Mathias a não desistir.
+Justificativa do sinal: A pressão para não desistir pode ser incentivo ou imposição.
+Observações: Interlocutores inferidos.
+
+Evento 81
+Neto Tiao 0 Oficina
+Localização na obra: Tropa de Elite 1, de 51:12 a 51:25
+Descrição: Neto e Tião tentam fazer a moto pegar.
+Justificativa do sinal: Trâmite.
+Observações: Falas parcialmente inferidas.
+
+Evento 82
+Santos Sardinha ? Escritorio
+Localização na obra: Tropa de Elite 1, de 51:49 a 52:08
+Descrição: Santos conta a Sardinha que o dinheiro já foi entregue.
+Justificativa do sinal: A conversa começa bem e termina em irritação.
+Observações: Nenhuma.
+
+Evento 83
+Mathias Neto + Quartel
+Localização na obra: Tropa de Elite 1, de 52:11 a 52:30
+Descrição: Neto e Mathias comemoram o resultado.
+Justificativa do sinal: Comemoração.
+Observações: Nenhuma.
+
+Evento 84
+Fabio Neto + Quartel
+Localização na obra: Tropa de Elite 1, de 52:11 a 52:17
+Descrição: Capitão elogia o plano.
+Justificativa do sinal: Elogio.
+Observações: Capitão inferido como Fábio.
+
+Evento 85
+Maria Mathias + Faculdade
+Localização na obra: Tropa de Elite 1, de 52:49 a 52:52
+Descrição: Maria cumprimenta Mathias.
+Justificativa do sinal: Cordialidade.
+Observações: Nenhuma.
+
+Evento 86
+Maria Mathias + Festa
+Localização na obra: Tropa de Elite 1, de 53:15 a 54:39
+Descrição: Maria e Mathias dançam na festa.
+Justificativa do sinal: Afeto.
+Observações: Nenhuma.
+
+Evento 87
+Maria Roberta + Festa
+Localização na obra: Tropa de Elite 1, de 53:27 a 53:32
+Descrição: Roberta recebe Maria.
+Justificativa do sinal: Cumprimento amistoso.
+Observações: Nenhuma.
+
+Evento 88
+Edu Maria + Festa
+Localização na obra: Tropa de Elite 1, de 53:27 a 53:32
+Descrição: Edu saudando Maria.
+Justificativa do sinal: Cumprimento amistoso.
+Observações: Nenhuma.
+
+Evento 89
+Linhares Mathias 0 Quartel
+Localização na obra: Tropa de Elite 1, de 55:03 a 55:10
+Descrição: Mathias instrui Linhares.
+Justificativa do sinal: Instrução.
+Observações: Nenhuma.
+
+Evento 90
+Neto Paulo + Cozinha
+Localização na obra: Tropa de Elite 1, de 55:22 a 55:34
+Descrição: Neto conversa com Paulo na cozinha.
+Justificativa do sinal: Tom amistoso.
+Observações: Nenhuma.
+
+Evento 91
+Neto PolicialRepreendeNeto - Quartel
+Localização na obra: Tropa de Elite 1, de 55:34 a 55:40
+Descrição: Alguém repreende Neto.
+Justificativa do sinal: Repreensão.
+Observações: Nenhuma.
+
+Evento 92
+Fabio Otavio 0 Refeitorio
+Localização na obra: Tropa de Elite 1, de 55:46 a 55:59
+Descrição: Superior manda Fábio verificar o baile.
+Justificativa do sinal: Ordem de serviço.
+Observações: Coronel inferido.
+
+Evento 93
+Rosane Nascimento + Telefone
+Localização na obra: Tropa de Elite 1, de 56:10 a 56:23
+Descrição: Telefonema afetuoso sobre o bebe.
+Justificativa do sinal: Afeto.
+Observações: Interlocutores inferidos.
+
+Evento 94
+Cao Nascimento 0 QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 56:52 a 56:59
+Descrição: Capitão manda avisar a equipe.
+Justificativa do sinal: Ordem.
+Observações: Nascimento inferido.
+
+Evento 95
+Fabio OficialOuveFabio 0 Quartel
+Localização na obra: Tropa de Elite 1, de 57:07 a 57:14
+Descrição: Fábio orienta um oficial a não informar o aspirante.
+Justificativa do sinal: Combinação.
+Observações: Nenhuma.
+
+Evento 96
+Fabio Neto - Quartel
+Localização na obra: Tropa de Elite 1, de 57:16 a 57:39
+Descrição: Fábio proíbe o fuzil e manda Neto consertar a moto.
+Justificativa do sinal: Repreensão.
+Observações: Nenhuma.
+
+Evento 97
+Neto SuperiorArrego 0 Quartel
+Localização na obra: Tropa de Elite 1, de 57:39 a 57:42
+Descrição: Superior pergunta a Neto sobre o arrego do bicho.
+Justificativa do sinal: Trâmite.
+Observações: Nenhuma.
+
+Evento 98
+Fabio PolicialAvisaBaile 0 Quartel
+Localização na obra: Tropa de Elite 1, de 57:43 a 57:46
+Descrição: Policial avisa Fábio da hora do baile.
+Justificativa do sinal: Aviso.
+Observações: Nenhuma.
+
+Evento 99
+Mathias Neto + Quartel
+Localização na obra: Tropa de Elite 1, de 58:05 a 58:14
+Descrição: Neto avisa Mathias do perigo a Fábio e pede ajuda.
+Justificativa do sinal: Cooperação.
+Observações: Nenhuma.
+
+Evento 100
+Fabio Oliveira - Favela
+Localização na obra: Tropa de Elite 1, de 60:30 a 60:54
+Descrição: Policiais cercados discutem e se xingam.
+Justificativa do sinal: Conflito.
+Observações: Fábio e Oliveira inferidos pela imagem e patente.
+
+Evento 101
+Deputado Otavio + Boate
+Localização na obra: Tropa de Elite 1, de 61:00 a 61:16
+Descrição: Coronel oferece apoio a um deputado e negocia.
+Justificativa do sinal: Acordo.
+Observações: Coronel inferido como Otavio.
+
+Evento 102
+Oliveira Otavio 0 Telefone
+Localização na obra: Tropa de Elite 1, de 61:12 a 61:16
+Descrição: Oliveira atende/chama o coronel por telefone.
+Justificativa do sinal: Contato.
+Observações: Coronel inferido.
+
+Evento 103
+Nascimento TraficanteInterrogado - Favela
+Localização na obra: Tropa de Elite 1, de 61:43 a 62:30
+Descrição: Capitão tortura um traficante com saco plastico e manda mata-lo.
+Justificativa do sinal: Violência.
+Observações: Nascimento inferido.
+
+Evento 104
+Nascimento PolicialInterrogatorio 0 Favela
+Localização na obra: Tropa de Elite 1, de 61:43 a 62:30
+Descrição: Policial informa que o preso desmaiou e pergunta o que fazer.
+Justificativa do sinal: Trâmite.
+Observações: Nenhuma.
+
+Evento 105
+Carvalho Nascimento 0 Radio
+Localização na obra: Tropa de Elite 1, de 62:15 a 62:25
+Descrição: Aviso de que o Babilônia está cercado e resposta.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 106
+Neto PolicialResgateBOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 64:19 a 64:30
+Descrição: Policial do BOPE aborda Neto, que se identifica.
+Justificativa do sinal: Protocolo.
+Observações: Nenhuma.
+
+Evento 107
+Mathias PolicialResgateBOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 64:19 a 64:30
+Descrição: Policial do BOPE aborda Mathias, que se identifica.
+Justificativa do sinal: Protocolo.
+Observações: Nenhuma.
+
+Evento 108
+Nascimento PolicialResgateBOPE 0 Favela
+Localização na obra: Tropa de Elite 1, de 64:36 a 64:40
+Descrição: Policial relata ao 01 quem foi encontrado.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 109
+Bocao Nascimento 0 Favela
+Localização na obra: Tropa de Elite 1, de 64:42 a 64:47
+Descrição: Pedido para Bocão verificar um corpo/preso.
+Justificativa do sinal: Ordem.
+Observações: Autor inferido.
+
+Evento 110
+Nascimento Neto ? Favela
+Localização na obra: Tropa de Elite 1, de 64:48 a 64:57
+Descrição: Capitão pergunta se Neto está ferido e o manda carregar corpo.
+Justificativa do sinal: O capitão se preocupa se ele está ferido, mas também o manda carregar um corpo.
+Observações: Nascimento inferido.
+
+Evento 111
+Nascimento Mathias ? Favela
+Localização na obra: Tropa de Elite 1, de 64:48 a 64:57
+Descrição: Capitão pergunta se Mathias está ferido e o manda carregar corpo.
+Justificativa do sinal: O capitão se preocupa se ele está ferido, mas também o manda carregar um corpo.
+Observações: Nascimento inferido.
+
+Evento 112
+Rosane Nascimento + Telefone
+Localização na obra: Tropa de Elite 1, de 65:02 a 65:20
+Descrição: Nascimento acalma a esposa, que entrou em trabalho de parto.
+Justificativa do sinal: Apoio.
+Observações: Nenhuma.
+
+Evento 113
+Nascimento OficialBOPE02 + Favela
+Localização na obra: Tropa de Elite 1, de 65:23 a 65:39
+Descrição: Nascimento passa a ocorrência ao 02 e é parabenizado.
+Justificativa do sinal: Cordialidade.
+Observações: Nenhuma.
+
+Evento 114
+Mathias Neto + Favela
+Localização na obra: Tropa de Elite 1, de 65:45 a 65:50
+Descrição: Neto e Mathias carregam um corpo juntos.
+Justificativa do sinal: Cooperação.
+Observações: Nenhuma.
+
+Evento 115
+Fabio Neto + Rua
+Localização na obra: Tropa de Elite 1, de 65:53 a 66:10
+Descrição: Neto é abordado após o resgate com gratidão.
+Justificativa do sinal: Há apoio, cooperação ou afeto entre os dois.
+Observações: Falante inferido como Fábio.
+
+Evento 116
+Jornalista Oliveira - Rua
+Localização na obra: Tropa de Elite 1, de 65:55 a 66:10
+Descrição: Oliveira expulsa alguém, aparentemente jornalistas.
+Observações: Alvo inferido.
+
+Evento 117
+Neto SargentoBOPE 0 Rua
+Localização na obra: Tropa de Elite 1, de 66:13 a 66:21
+Descrição: Neto pergunta a um sargento como entrar na unidade.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 118
+CoronelBOPE Nascimento + QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 66:40 a 67:15
+Descrição: Coronel cumprimenta Nascimento pelo filho e anuncia o curso como presente.
+Justificativa do sinal: Cordialidade.
+Observações: Coronel inferido.
+
+Evento 119
+CoronelBOPE Renan 0 QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 66:52 a 66:57
+Descrição: Coronel manda Renan por os óculos.
+Justificativa do sinal: Instrução.
+Observações: Nenhuma.
+
+Evento 120
+Nascimento Renan 0 QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 67:45 a 68:00
+Descrição: Pergunta a Renan sobre a vista e sobre os aspirantes.
+Justificativa do sinal: Informação com brincadeira.
+Observações: Nascimento inferido.
+
+Evento 121
+Carvalho CoronelBOPE ? QuartelBOPE
+Localização na obra: Tropa de Elite 1, de 68:00 a 68:24
+Descrição: Coronel adverte sobre agressão a aluno e Carvalho se justifica entre risos.
+Justificativa do sinal: O coronel dá uma advertência, mas o clima é leve e termina em risos.
+Observações: Nenhuma.
+
+Evento 122
+Edu Maria 0 ONG
+Localização na obra: Tropa de Elite 1, de 69:18 a 69:21
+Descrição: Edu avisa Maria que houve problema.
+Justificativa do sinal: Alerta.
+Observações: Nenhuma.
+
+Evento 123
+Baiano Maria - ONG
+Localização na obra: Tropa de Elite 1, de 69:22 a 70:48
+Descrição: Baiano confronta e ameaça Maria.
+Justificativa do sinal: Ameaça.
+Observações: Nenhuma.
+
+Evento 124
+Baiano Jameco 0 ONG
+Localização na obra: Tropa de Elite 1, de 70:34 a 70:36
+Descrição: Baiano manda Jameco se aproximar de alguém.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 125
+AndrePedrosa InstrutorCurso - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 72:32 a 73:06
+Descrição: Instrutor humilha o aluno 01 até ele desistir.
+Justificativa do sinal: Violência.
+Observações: Instrutor não confirmado.
+
+Evento 126
+AuxiliarCurso Nascimento 0 CursoBOPE
+Localização na obra: Tropa de Elite 1, de 74:21 a 74:23
+Descrição: Auxiliar avisa o coordenador que o 05 dorme.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 127
+Aluno05 Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 74:29 a 74:57
+Descrição: Nascimento pune o 05 com uma granada na mão.
+Justificativa do sinal: Ameaça.
+Observações: Nenhuma.
+
+Evento 128
+AlunoXerife Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 75:22 a 75:41
+Descrição: Capitão ridiculariza o xerife sobre o tempo de almoço.
+Justificativa do sinal: Humilhação.
+Observações: Nascimento inferido.
+
+Evento 129
+Nascimento Neto - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 76:14 a 76:30
+Descrição: Neto é repreendido pela comida no chão.
+Justificativa do sinal: Repreensão.
+Observações: Nenhuma.
+
+Evento 130
+Fabio Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 76:29 a 77:19
+Descrição: Capitão obriga o 02 a comer do chão.
+Justificativa do sinal: Humilhação.
+Observações: Nenhuma.
+
+Evento 131
+AlunoXerife InstrutorCurso - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 77:34 a 77:47
+Descrição: Instrutor repreende o xerife na marcha.
+Justificativa do sinal: Repreensão.
+Observações: Instrutor não confirmado.
+
+Evento 132
+Fabio Neto + CursoBOPE
+Localização na obra: Tropa de Elite 1, de 78:06 a 78:19
+Descrição: Neto acorda o 02 e tenta cuidar do pé dele.
+Justificativa do sinal: Cuidado em linguagem ríspida.
+Observações: Nenhuma.
+
+Evento 133
+Fabio Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 78:22 a 80:42
+Descrição: Capitão faz o 02 xerife, o humilha por corrupção e o leva a desistir.
+Justificativa do sinal: Hostilidade.
+Observações: Nenhuma.
+
+Evento 134
+Aluno23 Fabio 0 CursoBOPE
+Localização na obra: Tropa de Elite 1, de 78:46 a 78:48
+Descrição: Fábio apressa o aluno 23.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 135
+Aluno12 Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 80:58 a 81:07
+Descrição: Capitão nomeia o 12 xerife e ele desiste.
+Justificativa do sinal: Pressão.
+Observações: Nenhuma.
+
+Evento 136
+Aluno08 Nascimento - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 81:19 a 81:36
+Descrição: Capitão chama o 08 em meio aos desligamentos.
+Observações: Nenhuma.
+
+Evento 137
+Maria Mathias - Faculdade
+Localização na obra: Tropa de Elite 1, de 81:59 a 82:39
+Descrição: Maria acusa Mathias de mentir e de colocar sua vida em risco.
+Justificativa do sinal: Briga.
+Observações: Nenhuma.
+
+Evento 138
+Nascimento Rosane + CasaNascimento
+Localização na obra: Tropa de Elite 1, de 82:44 a 83:18
+Descrição: Nascimento cuida do bebe com Rosane e conta sobre o substituto.
+Justificativa do sinal: Afeto.
+Observações: Nenhuma.
+
+Evento 139
+Nascimento Neto + CursoBOPE
+Localização na obra: Tropa de Elite 1, de 83:40 a 83:44
+Descrição: Instrutor elogia o 06 no tiro.
+Justificativa do sinal: Elogio.
+Observações: Nascimento inferido.
+
+Evento 140
+Aluno23 InstrutorCurso - CursoBOPE
+Localização na obra: Tropa de Elite 1, de 83:49 a 84:07
+Descrição: Instrutor repreende o 23 por estar sem bandoleira.
+Justificativa do sinal: Repreensão.
+Observações: Instrutor não confirmado.
+
+Evento 141
+Aluno05 Nascimento 0 CursoBOPE
+Localização na obra: Tropa de Elite 1, de 84:25 a 84:40
+Descrição: Capitão orienta o 05 na progressão.
+Justificativa do sinal: Instrução.
+Observações: Nenhuma.
+
+Evento 142
+Nascimento Neto + CursoBOPE
+Localização na obra: Tropa de Elite 1, de 85:06 a 85:19
+Descrição: Capitão orienta e elogia o 06.
+Justificativa do sinal: Elogio.
+Observações: Nenhuma.
+
+Evento 143
+Nascimento Neto - Favela
+Localização na obra: Tropa de Elite 1, de 85:52 a 87:09
+Descrição: Capitão manda voltar e diz que ele não merece a farda.
+Justificativa do sinal: Humilhação.
+Observações: Alvo inferido como Neto.
+
+Evento 144
+Nascimento Rosane - CasaNascimento
+Localização na obra: Tropa de Elite 1, de 87:29 a 88:50
+Descrição: Discussão sobre remédios, saída do BOPE e o substituto.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 145
+Neto Tatuador 0 EstudioTatuagem
+Localização na obra: Tropa de Elite 1, de 88:57 a 89:06
+Descrição: Tatuagem da caveira.
+Justificativa do sinal: Combinação amistosa.
+Observações: Participantes inferidos.
+
+Evento 146
+Edu Mathias - ONG
+Localização na obra: Tropa de Elite 1, de 90:33 a 91:27
+Descrição: Mathias intimida o rapaz e exige encontro com Romerito.
+Justificativa do sinal: Ameaça.
+Observações: Nenhuma.
+
+Evento 147
+Baiano Edu - Favela
+Localização na obra: Tropa de Elite 1, de 91:52 a 93:21
+Descrição: Baiano interroga e pressiona Edu sobre o PM; cenas intercaladas contadas uma vez.
+Justificativa do sinal: Ameaça.
+Observações: Nenhuma.
+
+Evento 148
+Mathias Neto + CasaMathias
+Localização na obra: Tropa de Elite 1, de 92:25 a 93:02
+Descrição: Neto leva recado da entrevista e incentiva Mathias.
+Justificativa do sinal: Apoio.
+Observações: Nenhuma.
+
+Evento 149
+AdvogadoEntrevistador Mathias 0 Escritorio
+Localização na obra: Tropa de Elite 1, de 93:43 a 93:48
+Descrição: Entrevista de Mathias com advogado.
+Justificativa do sinal: Conversa profissional.
+Observações: Nenhuma.
+
+Evento 150
+CriancaFliperama HomemFliperama + Fliperama
+Localização na obra: Tropa de Elite 1, de 93:58 a 94:06
+Descrição: Homem incentiva uma criança e pede mais fichas para ela.
+Justificativa do sinal: Gentileza.
+Observações: Nenhuma.
+
+Evento 151
+HomemFliperama Ze 0 Fliperama
+Localização na obra: Tropa de Elite 1, de 94:04 a 94:06
+Descrição: Homem pede fichas a Zé.
+Justificativa do sinal: Pedido.
+Observações: Nenhuma.
+
+Evento 152
+Neto Romerito + Favela
+Localização na obra: Tropa de Elite 1, de 94:24 a 94:49
+Descrição: Entrega dos óculos a Romerito, que o avisa para ir embora.
+Justificativa do sinal: Ajuda.
+Observações: Nenhuma.
+
+Evento 153
+Baiano Neto - Favela
+Localização na obra: Tropa de Elite 1, de 94:49 a 95:14
+Descrição: Baiano atira e manda finalizar o policial.
+Justificativa do sinal: Violência.
+Observações: Atirador inferido.
+
+Evento 154
+Nelza VisitanteONG + ONG
+Localização na obra: Tropa de Elite 1, de 95:36 a 95:40
+Descrição: Alguém cumprimenta Nelza.
+Justificativa do sinal: Cumprimento.
+Observações: Nenhuma.
+
+Evento 155
+Tim VitimaInvasaoONG - ONG
+Localização na obra: Tropa de Elite 1, de 95:47 a 96:10
+Descrição: Invasão armada; pedem a Tim que abaixe a arma.
+Justificativa do sinal: Agressão.
+Observações: Nenhuma.
+
+Evento 156
+Maria PessoaIndicaMathias 0 Hospital
+Localização na obra: Tropa de Elite 1, de 96:32 a 96:34
+Descrição: Maria pergunta por Mathias e recebe a indicação.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 157
+Carvalho Nascimento 0 Hospital
+Localização na obra: Tropa de Elite 1, de 96:39 a 96:48
+Descrição: Nascimento e Carvalho conversam sobre o ferimento de Neto.
+Justificativa do sinal: Informação e consolo.
+Observações: Nenhuma.
+
+Evento 158
+Maria Mathias - Hospital
+Localização na obra: Tropa de Elite 1, de 96:49 a 97:27
+Descrição: Maria pede ajuda e Mathias a rejeita.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 159
+Baiano Roberta - Favela
+Localização na obra: Tropa de Elite 1, de 97:31 a 97:55
+Descrição: Baiano executa Roberta.
+Justificativa do sinal: Violência.
+Observações: Execução inferida pelo disparo e noticiário.
+
+Evento 160
+Baiano Rodrigues - Favela
+Localização na obra: Tropa de Elite 1, de 97:39 a 97:55
+Descrição: Baiano manda queimar Rodrigues.
+Justificativa do sinal: Violência.
+Observações: Nenhuma.
+
+Evento 161
+Baiano TraficanteCombustivel 0 Favela
+Localização na obra: Tropa de Elite 1, de 97:44 a 97:46
+Descrição: Comparsa informa a Baiano sobre o combustível.
+Justificativa do sinal: Cooperação em crime, informativa.
+Observações: Nenhuma.
+
+Evento 162
+Nascimento Rosane - CasaNascimento
+Localização na obra: Tropa de Elite 1, de 98:16 a 99:05
+Descrição: Nascimento grita com Rosane e a manda sair de casa.
+Justificativa do sinal: Agressão verbal.
+Observações: Nenhuma.
+
+Evento 163
+AnaLuisa SecretarioSeguranca 0 Televisao
+Localização na obra: Tropa de Elite 1, de 99:30 a 99:40
+Descrição: Repórter entrevista o secretário de segurança.
+Justificativa do sinal: Entrevista.
+Observações: Nenhuma.
+
+Evento 164
+Maria Romerito + CasaMaria
+Localização na obra: Tropa de Elite 1, de 99:48 a 99:55
+Descrição: Menino se preocupa e chama Maria.
+Justificativa do sinal: Cuidado.
+Observações: Interlocutores inferidos.
+
+Evento 165
+Maria Mathias ? Cemiterio
+Localização na obra: Tropa de Elite 1, de 101:14 a 101:47
+Descrição: Conversa tensa no enterro que termina com a indicação de Rose.
+Justificativa do sinal: A conversa começa tensa e termina em ajuda.
+Observações: Falantes inferidos.
+
+Evento 166
+PolicialInterrogaRose Rose - CasaRose
+Localização na obra: Tropa de Elite 1, de 101:51 a 102:15
+Descrição: Policial agride e interroga Rose.
+Justificativa do sinal: Violência.
+Observações: Nenhuma.
+
+Evento 167
+Nascimento PolicialInterrogaRose - CasaRose
+Localização na obra: Tropa de Elite 1, de 102:09 a 102:12
+Descrição: Capitão manda o policial parar.
+Justificativa do sinal: Contenção com repreensão.
+Observações: Nenhuma.
+
+Evento 168
+Nascimento Rose - CasaRose
+Localização na obra: Tropa de Elite 1, de 102:12 a 102:15
+Descrição: Exigência final para Rose falar.
+Observações: Falante inferido.
+
+Evento 169
+Nascimento TraficanteSobreBaiano - Favela
+Localização na obra: Tropa de Elite 1, de 102:31 a 103:05
+Descrição: BOPE interroga um traficante sobre Baiano.
+Justificativa do sinal: Violência.
+Observações: Capitão identificado pela fala.
+
+Evento 170
+Nascimento PolicialSabePlayboy 0 Favela
+Localização na obra: Tropa de Elite 1, de 103:02 a 103:10
+Descrição: Policial diz ao capitão que sabe quem é o playboy.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 171
+Edu Mathias - Passeata
+Localização na obra: Tropa de Elite 1, de 104:12 a 104:45
+Descrição: Mathias agride o rapaz na passeata.
+Justificativa do sinal: Violência.
+Observações: Alvo inferido como Edu.
+
+Evento 172
+Maria Mathias - Passeata
+Localização na obra: Tropa de Elite 1, de 104:12 a 104:56
+Descrição: Maria tenta parar Mathias e é insultada.
+Justificativa do sinal: Briga.
+Observações: Nenhuma.
+
+Evento 173
+Manifestante Mathias - Passeata
+Localização na obra: Tropa de Elite 1, de 104:24 a 104:30
+Descrição: Manifestante xinga Mathias.
+Justificativa do sinal: Confronto.
+Observações: Nenhuma.
+
+Evento 174
+Mathias PessoaCobradaMaconha - Rua
+Localização na obra: Tropa de Elite 1, de 105:04 a 105:24
+Descrição: Policial exige a maconha com violência.
+Justificativa do sinal: Há agressão, ameaça, briga ou oposição entre os dois.
+Observações: Mathias inferido pela narração.
+
+Evento 175
+Mathias MoradorRevistado - Favela
+Localização na obra: Tropa de Elite 1, de 105:49 a 106:00
+Descrição: Mathias esculacha um morador em revista.
+Justificativa do sinal: Abordagem agressiva.
+Observações: Nenhuma.
+
+Evento 176
+Nascimento PolicialEquipe360 0 Favela
+Localização na obra: Tropa de Elite 1, de 106:04 a 106:10
+Descrição: Capitão orienta um policial sobre a equipe.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 177
+MoradorTenis Nascimento - CasaMorador
+Localização na obra: Tropa de Elite 1, de 106:20 a 106:44
+Descrição: Capitão revista a casa e leva o morador por causa do tênis.
+Justificativa do sinal: Pede licença e depois detem.
+Observações: Nenhuma.
+
+Evento 178
+Nascimento Policial04BOPE 0 CasaMorador
+Localização na obra: Tropa de Elite 1, de 106:29 a 106:38
+Descrição: Capitão manda o 04 revistar o armário.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 179
+Nascimento Renan - Favela
+Localização na obra: Tropa de Elite 1, de 106:46 a 107:06
+Descrição: Renan discorda da tortura e Nascimento o confronta.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 180
+EstudanteFavela Nascimento - Favela
+Localização na obra: Tropa de Elite 1, de 107:08 a 108:22
+Descrição: Capitão interroga e tortura o estudante.
+Justificativa do sinal: Violência.
+Observações: Nenhuma.
+
+Evento 181
+Nascimento PolicialRelataEstudante 0 Favela
+Localização na obra: Tropa de Elite 1, de 107:59 a 108:05
+Descrição: Policial informa ao capitão que o rapaz não entrega.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 182
+EstudanteFavela Mathias - Favela
+Localização na obra: Tropa de Elite 1, de 108:06 a 108:22
+Descrição: Mathias ameaça o estudante.
+Justificativa do sinal: Violência.
+Observações: Nenhuma.
+
+Evento 183
+Baiano Xaveco 0 Esconderijo
+Localização na obra: Tropa de Elite 1, de 108:37 a 108:59
+Descrição: Baiano e Xaveco conversam no esconderijo.
+Justificativa do sinal: Alerta e ordem.
+Observações: Nenhuma.
+
+Evento 184
+Nascimento PolicialBuscaBaiano 0 Favela
+Localização na obra: Tropa de Elite 1, de 109:29 a 109:32
+Descrição: Policial informa ao capitão que não há ninguém.
+Justificativa do sinal: Informação.
+Observações: Nenhuma.
+
+Evento 185
+Baiano Nascimento - Laje
+Localização na obra: Tropa de Elite 1, de 109:39 a 110:01
+Descrição: Baiano ferido pede socorro e ouve que vai morrer.
+Justificativa do sinal: Violência.
+Observações: Interlocutor inferido.
+
+Evento 186
+Nascimento Policial07BOPE 0 Laje
+Localização na obra: Tropa de Elite 1, de 110:02 a 110:08
+Descrição: Capitão pede a arma ao 07 e manda soltar o rapaz.
+Justificativa do sinal: Ordem.
+Observações: Nenhuma.
+
+Evento 187
+Mathias Nascimento + Laje
+Localização na obra: Tropa de Elite 1, de 110:13 a 110:21
+Descrição: Nascimento chama Mathias e entrega a execução a ele.
+Justificativa do sinal: Passagem de posto, tratada como cooperação.
+Observações: Nenhuma.
+
+Evento 188
+Baiano Mathias - Laje
+Localização na obra: Tropa de Elite 1, de 110:21 a 110:46
+Descrição: Mathias executa Baiano.
+Justificativa do sinal: Violência.
+Observações: Nenhuma.
+
+
+TROPA DE ELITE 2
+
+Evento 1
+Beirada AgenteBangu1 0 Bangu1
+Localização na obra: Tropa de Elite 2, de 9:35 a 10:00
+Descrição: Beirada confirma com um agente que está tudo conforme o combinado.
+Justificativa do sinal: Troca informativa.
+Observações: Agente inferido pela imagem.
+
+Evento 2
+Beirada LiderFaccaoRival - Bangu1
+Localização na obra: Tropa de Elite 2, de 11:05 a 12:00
+Descrição: Beirada armado confronta e ameaça o líder rival ferido.
+Justificativa do sinal: Ameaça de morte.
+Observações: Nenhuma.
+
+Evento 3
+Mathias Nascimento 0 Radio
+Localização na obra: Tropa de Elite 2, de 14:05 a 18:55
+Descrição: Nascimento coordena Mathias pelo rádio (posição, arma, colete, calma).
+Justificativa do sinal: Ordens de serviço.
+Observações: Montagem alternada contada uma vez. Mathias pelo nome André e imagem.
+
+Evento 4
+Formoso Nascimento 0 Telefone
+Localização na obra: Tropa de Elite 2, de 15:00 a 15:20
+Descrição: Nascimento telefona ao comandante pedindo autorização.
+Justificativa do sinal: Pedido de serviço.
+Observações: Formoso identificado pela imagem.
+
+Evento 5
+Formoso Gelino 0 GabineteGovernador
+Localização na obra: Tropa de Elite 2, de 15:15 a 15:45
+Descrição: Formoso leva ao governador o pedido de permissão.
+Justificativa do sinal: Trâmite protocolar.
+Observações: Nenhuma.
+
+Evento 6
+Gelino Guaracy 0 GabineteGovernador
+Localização na obra: Tropa de Elite 2, de 15:20 a 15:45
+Descrição: Homem de terno opina sobre a invasão e o governador recusa.
+Justificativa do sinal: Debate sem hostilidade.
+Observações: Guaracy identificado pelo rosto. falas inferidas.
+
+Evento 7
+Fraga Nascimento - Bangu1
+Localização na obra: Tropa de Elite 2, de 15:55 a 16:40
+Descrição: Nascimento recusa a entrada de Fraga, que insiste.
+Justificativa do sinal: Oposição direta.
+Observações: Nenhuma.
+
+Evento 8
+Beirada Fraga - Bangu1
+Localização na obra: Tropa de Elite 2, de 17:00 a 18:50
+Descrição: Fraga negocia com Beirada, que o faz refem com arma.
+Justificativa do sinal: Termina em violência.
+Observações: Nenhuma.
+
+Evento 9
+Beirada Mathias - Bangu1
+Localização na obra: Tropa de Elite 2, de 18:55 a 19:15
+Descrição: Mathias atira em Beirada.
+Justificativa do sinal: Violência.
+Observações: Atirador confirmado pela narração.
+
+Evento 10
+Fraga ReporterTV 0 Televisao
+Localização na obra: Tropa de Elite 2, de 21:00 a 21:55
+Descrição: Repórter pergunta a Fraga sobre a violência do BOPE e ele responde.
+Justificativa do sinal: Entrevista.
+Observações: Repórter só ouvido.
+
+Evento 11
+Nascimento Pinheiro 0 Telefone
+Localização na obra: Tropa de Elite 2, de 22:00 a 22:40
+Descrição: Nascimento fala ao telefone com Pinheiro sobre a imprensa.
+Justificativa do sinal: Trâmite.
+Observações: Pinheiro só ouvido.
+
+Evento 12
+Mathias Nascimento ? QuartelBOPE
+Localização na obra: Tropa de Elite 2, de 22:35 a 23:15
+Descrição: Mathias quer assumir a culpa e falar a imprensa; Nascimento o contem e repreende.
+Justificativa do sinal: Nascimento protege Mathias, mas também o repreende.
+Observações: Nenhuma.
+
+Evento 13
+Nascimento PolicialBuscaComandante 0 QuartelBOPE
+Localização na obra: Tropa de Elite 2, de 23:15 a 23:25
+Descrição: Nascimento pergunta pelo comandante geral e manda descobrir onde está.
+Justificativa do sinal: Ordem de serviço.
+Observações: Interlocutor sem nome confirmado.
+
+Evento 14
+AssessorBarbudo Guaracy 0 Restaurante
+Localização na obra: Tropa de Elite 2, de 23:35 a 24:05
+Descrição: Guaracy e o assessor discutem o futuro de Nascimento.
+Justificativa do sinal: Conversa de bastidor.
+Observações: Falas inferidas pela imagem.
+
+Evento 15
+Nascimento Guaracy + Restaurante
+Localização na obra: Tropa de Elite 2, de 24:05 a 24:35
+Descrição: Guaracy abraça, parabeniza e da boas-vindas a Nascimento.
+Justificativa do sinal: Apoio e cordialidade.
+Observações: Nenhuma.
+
+Evento 16
+Nascimento Valmir + SecretariaSeguranca
+Localização na obra: Tropa de Elite 2, de 27:40 a 28:45
+Descrição: Valmir recebe Nascimento e mostra a central de grampos e câmeras.
+Justificativa do sinal: Cooperação.
+Observações: Nenhuma.
+
+Evento 17
+Fabio Rocha - Batalhao
+Localização na obra: Tropa de Elite 2, de 28:45 a 29:25
+Descrição: Oficial sugere matar o caveira que chega e Fábio proíbe.
+Justificativa do sinal: Oposição.
+Observações: Rocha inferido pelo rosto, nome não dito.
+
+Evento 18
+Fabio Mathias - Batalhao
+Localização na obra: Tropa de Elite 2, de 29:35 a 31:05
+Descrição: Mathias se apresenta a Fábio, que o ridiculariza e o manda ao arquivo.
+Justificativa do sinal: Humilhação.
+Observações: Montagem alternada com a cena do secretário.
+
+Evento 19
+Nascimento Guaracy + GabineteSecretario
+Localização na obra: Tropa de Elite 2, de 29:45 a 30:25
+Descrição: Nascimento pede por Mathias e Guaracy concorda e elogia o pedido.
+Justificativa do sinal: Apoio explícito.
+Observações: Nenhuma.
+
+Evento 20
+Clara Mathias 0 Batalhao
+Localização na obra: Tropa de Elite 2, de 31:05 a 31:35
+Descrição: Clara pede para gravar e registra o desabafo de Mathias.
+Justificativa do sinal: Entrevista.
+Observações: Nenhuma.
+
+Evento 21
+Mathias Nascimento - CelaPrisional
+Localização na obra: Tropa de Elite 2, de 31:55 a 33:30
+Descrição: Nascimento visita Mathias preso e discutem.
+Justificativa do sinal: Briga.
+Observações: Nenhuma.
+
+Evento 22
+Nascimento Rafael ? Ginasio
+Localização na obra: Tropa de Elite 2, de 33:45 a 35:30
+Descrição: Nascimento orienta Rafael no judô e o critica após a derrota.
+Justificativa do sinal: Nascimento orienta o filho no judô, mas o critica depois da derrota.
+Observações: Nenhuma.
+
+Evento 23
+Nascimento Rosane - Cafe
+Localização na obra: Tropa de Elite 2, de 35:35 a 36:40
+Descrição: Rosane e Nascimento discutem sobre mentir ao filho.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 24
+Rocha TraficanteArrego - Favela
+Localização na obra: Tropa de Elite 2, de 39:45 a 40:45
+Descrição: Policiais tomam dinheiro e relógio de traficante por pagar pouco arrego.
+Justificativa do sinal: Extorsão.
+Observações: Rocha inferido pela fala.
+
+Evento 25
+Fabio Rocha 0 Batalhao
+Localização na obra: Tropa de Elite 2, de 40:40 a 41:00
+Descrição: Rocha conversa com Fábio na sala do comandante.
+Observações: Presença confirmada pelos crachás.
+
+Evento 26
+Fabio Formoso - Batalhao
+Localização na obra: Tropa de Elite 2, de 41:00 a 41:35
+Descrição: Fábio reclama de Rocha e Formoso ameaça transferir Fábio.
+Justificativa do sinal: Confronto.
+Observações: Crachás conferidos.
+
+Evento 27
+Rocha TraficanteGato - Favela
+Localização na obra: Tropa de Elite 2, de 41:40 a 42:35
+Descrição: Rocha exige parte do gatonet; o jovem protesta e há um tiro.
+Justificativa do sinal: Extorsão e violência.
+Observações: Crachá Rocha na farda.
+
+Evento 28
+MilicianoGas MoradorIdoso - Favela
+Localização na obra: Tropa de Elite 2, de 42:40 a 43:15
+Descrição: Miliciano confisca o botijão de gás de um idoso.
+Justificativa do sinal: Abuso.
+Observações: Nenhuma.
+
+Evento 29
+Fraga PresidenteAssembleia - Assembleia
+Localização na obra: Tropa de Elite 2, de 46:35 a 48:10
+Descrição: Fraga apresenta documentos sobre milícias e o presidente recusa em ano de eleição.
+Justificativa do sinal: Recusa e oposição.
+Observações: Falas e cargo inferidos.
+
+Evento 30
+Fortunato Fraga - Assembleia
+Localização na obra: Tropa de Elite 2, de 46:45 a 48:05
+Descrição: Fortunato e Fraga discutem sobre a investigação das milícias.
+Justificativa do sinal: Briga verbal.
+Observações: Falas atribuídas pela imagem.
+
+Evento 31
+Gelino Guaracy + Estudio
+Localização na obra: Tropa de Elite 2, de 48:25 a 48:45
+Descrição: Guaracy e o governador se cumprimentam na sessão de fotos.
+Justificativa do sinal: Cordialidade.
+Observações: Autoria das falas inferida.
+
+Evento 32
+Rafael FuncionarioEscritorio 0 Escritorio
+Localização na obra: Tropa de Elite 2, de 49:00 a 49:30
+Descrição: Rafael pede para ir embora, é liberado e recebe agradecimento.
+Justificativa do sinal: Troca protocolar.
+Observações: Inferido.
+
+Evento 33
+DelegadoMaconha Fraga 0 Delegacia
+Localização na obra: Tropa de Elite 2, de 49:35 a 50:45
+Descrição: Delegado informa Fraga sobre o termo a ser assinado.
+Justificativa do sinal: Trâmite.
+Observações: Falante inferido.
+
+Evento 34
+Nascimento Fraga - Delegacia
+Localização na obra: Tropa de Elite 2, de 49:55 a 50:50
+Descrição: Nascimento e Fraga discutem sobre a maconha e Rafael, com insultos.
+Justificativa do sinal: Briga.
+Observações: Nenhuma.
+
+Evento 35
+Rafael Rosane - CasaFraga
+Localização na obra: Tropa de Elite 2, de 50:50 a 51:15
+Descrição: Rafael e Rosane discutem por ele ter assumido a droga.
+Observações: Falante da repreensão não confirmado.
+
+Evento 36
+Fraga Rosane - CasaFraga
+Localização na obra: Tropa de Elite 2, de 51:15 a 51:45
+Descrição: Rosane cobra Fraga para mandar Júlia embora e ele discorda.
+Justificativa do sinal: Discussão.
+Observações: Falas inferidas pela imagem.
+
+Evento 37
+Rocha Gelino + Festa
+Localização na obra: Tropa de Elite 2, de 54:35 a 54:50
+Descrição: Rocha e o governador se abraçam na festa.
+Justificativa do sinal: Afeto.
+Observações: Identificação pela imagem (inferido).
+
+Evento 38
+Fabio Rocha ? Barco
+Localização na obra: Tropa de Elite 2, de 54:50 a 56:30
+Descrição: Fábio e Rocha, no barco, reclamam, planejam tomar o bairro Tanque e discutem.
+Justificativa do sinal: Eles planejam juntos e também discutem.
+Observações: Montagem alternada com a delegacia.
+
+Evento 39
+MascaradoDelegacia PolicialDelegacia - Delegacia
+Localização na obra: Tropa de Elite 2, de 55:25 a 55:55
+Descrição: Mascarados rendem policial da delegacia e exigem a chave.
+Justificativa do sinal: Agressão e ameaça.
+Observações: Nenhuma.
+
+Evento 40
+Gelino Guaracy 0 GabineteGovernador
+Localização na obra: Tropa de Elite 2, de 58:15 a 58:55
+Descrição: Governador e secretário comentam o programa de Fortunato e a operação.
+Justificativa do sinal: Debate informativo.
+Observações: Identificação e falas inferidas.
+
+Evento 41
+Gelino Formoso 0 GabineteGovernador
+Localização na obra: Tropa de Elite 2, de 58:15 a 58:55
+Descrição: Governador se dirige ao secretário sobre o programa e a operação.
+Justificativa do sinal: Debate informativo.
+Observações: Formoso identificado pelo rosto. falas inferidas.
+
+Evento 42
+Gelino AssessorCampanha ? GabineteGovernador
+Localização na obra: Tropa de Elite 2, de 58:55 a 59:25
+Descrição: Chega o material de campanha e ele é criticado.
+Justificativa do sinal: O material de campanha é criticado.
+Observações: Nenhuma.
+
+Evento 43
+Clara DelegadoAssaltado 0 Delegacia
+Localização na obra: Tropa de Elite 2, de 59:25 a 60:15
+Descrição: Mulher entrevista o delegado e ouve em reserva que não foram traficantes.
+Justificativa do sinal: Perguntas.
+Observações: Clara inferida pela imagem.
+
+Evento 44
+Fraga Clara + EscritorioFraga
+Localização na obra: Tropa de Elite 2, de 60:15 a 61:20
+Descrição: Fraga e Clara analisam o dossiê das milícias e ele pede ajuda para a CPI.
+Justificativa do sinal: Cooperação.
+Observações: Nenhuma.
+
+Evento 45
+Fraga Rafael 0 EscritorioFraga
+Localização na obra: Tropa de Elite 2, de 60:45 a 61:10
+Descrição: Fraga pede a Rafael uma cópia do dossiê e agradece.
+Justificativa do sinal: Pedido protocolar atendido.
+Observações: Nenhuma.
+
+Evento 46
+Nascimento Valmir 0 SecretariaSeguranca
+Localização na obra: Tropa de Elite 2, de 61:25 a 61:50
+Descrição: Valmir avisa sobre a operação no Tanque e Nascimento manda mobilizar a equipe.
+Justificativa do sinal: Trâmite de serviço.
+Observações: Valmir inferido pela imagem.
+
+Evento 47
+Rocha Mathias ? Bar
+Localização na obra: Tropa de Elite 2, de 62:00 a 63:15
+Descrição: Rocha propoe que Mathias o ajude a ocupar o Tanque e Mathias resiste.
+Justificativa do sinal: Rocha propõe uma parceria e Mathias resiste.
+Observações: Nenhuma.
+
+Evento 48
+Fabio Rocha + Bar
+Localização na obra: Tropa de Elite 2, de 62:05 a 63:15
+Descrição: Fábio pede a Rocha apoio para Mathias voltar ao BOPE.
+Justificativa do sinal: Pedido em favor de terceiro, tom cooperativo.
+Observações: Falas inferidas.
+
+Evento 49
+Fabio Mathias ? Bar
+Localização na obra: Tropa de Elite 2, de 62:05 a 63:15
+Descrição: Fábio cumprimenta Mathias e trata de sua volta ao BOPE.
+Justificativa do sinal: Parece haver apoio.
+Observações: Apoio inferido.
+
+Evento 50
+Nascimento Formoso - SalaOperacoes
+Localização na obra: Tropa de Elite 2, de 63:40 a 65:00
+Descrição: Nascimento contesta a invasão e discute com o secretário.
+Justificativa do sinal: Oposição.
+Observações: Nenhuma.
+
+Evento 51
+Nascimento Fabio - SalaOperacoes
+Localização na obra: Tropa de Elite 2, de 64:10 a 64:40
+Descrição: Nascimento contesta o informante de Fábio, que o defende.
+Justificativa do sinal: Oposição.
+Observações: Nenhuma.
+
+Evento 52
+EmpregadaGuaracy Guaracy 0 CasaGuaracy
+Localização na obra: Tropa de Elite 2, de 65:00 a 65:10
+Descrição: Mulher leva o telefone a Guaracy.
+Justificativa do sinal: Protocolar.
+Observações: Inferido.
+
+Evento 53
+Formoso Guaracy 0 Telefone
+Localização na obra: Tropa de Elite 2, de 65:05 a 65:25
+Descrição: Formoso telefona a Guaracy e confirma a invasão.
+Justificativa do sinal: Trâmite.
+Observações: Interlocutor inferido pela fala.
+
+Evento 54
+Nascimento Mathias - SecretariaSeguranca
+Localização na obra: Tropa de Elite 2, de 65:30 a 66:00
+Descrição: Nascimento cobra Mathias sobre a volta ao BOPE e Mathias responde com ressentimento.
+Justificativa do sinal: Conflito.
+Observações: Nenhuma.
+
+Evento 55
+Rocha Fabio 0 Favela
+Localização na obra: Tropa de Elite 2, de 70:35 a 71:15
+Descrição: Policiais comentam durante a operação que o BOPE vai pegar o dono.
+Justificativa do sinal: Informativa.
+Observações: Rocha inferido pela fala.
+
+Evento 56
+Mathias DonoTanque - Favela
+Localização na obra: Tropa de Elite 2, de 70:55 a 72:40
+Descrição: Mathias agride e interroga o dono do Tanque sobre as armas.
+Justificativa do sinal: Tortura e ameaça.
+Observações: Nenhuma.
+
+Evento 57
+Mathias Bocao 0 Favela
+Localização na obra: Tropa de Elite 2, de 72:25 a 72:40
+Descrição: Mathias manda Bocão repetir o saco no preso.
+Justificativa do sinal: Ordem em ação conjunta.
+Observações: Interlocutor pelo nome.
+
+Evento 58
+Mathias Rocha - Favela
+Localização na obra: Tropa de Elite 2, de 72:40 a 73:36
+Descrição: Mathias e Rocha se confrontam sobre o preso e o informante.
+Justificativa do sinal: Confronto.
+Observações: Falas inferidas.
+
+Evento 59
+Mathias Tatui 0 Favela
+Localização na obra: Tropa de Elite 2, de 72:55 a 73:10
+Descrição: Mathias manda Tatuí descer com o preso.
+Justificativa do sinal: Ordem de serviço.
+Observações: Interlocutor pelo nome.
+
+Evento 60
+Mathias Fabio - Favela
+Localização na obra: Tropa de Elite 2, de 72:55 a 73:36
+Descrição: Mathias cobra Fábio sobre o que está acontecendo.
+Justificativa do sinal: Cobrança.
+Observações: Falas inferidas.
+
+Evento 61
+Fabio Marreco - Favela
+Localização na obra: Tropa de Elite 2, de 73:40 a 73:48
+Descrição: Após Mathias ser baleado, Fábio cobra Marreco.
+Justificativa do sinal: Cobrança.
+Observações: Destinatário inferido pela fala.
+
+Evento 62
+Rocha Fabio - Favela
+Localização na obra: Tropa de Elite 2, de 73:48 a 74:20
+Descrição: Rocha e Fábio discutem a morte de Mathias e Rocha dita a versão.
+Justificativa do sinal: Briga.
+Observações: Crachás e rostos.
+
+Evento 63
+Nascimento Formoso - Cemiterio
+Localização na obra: Tropa de Elite 2, de 75:00 a 75:30
+Descrição: Nascimento fala em investigar a morte e Formoso defende a operação.
+Justificativa do sinal: Oposição no enterro.
+Observações: Nenhuma.
+
+Evento 64
+Nascimento Fabio - Cemiterio
+Localização na obra: Tropa de Elite 2, de 76:20 a 76:55
+Descrição: Nascimento pressiona Fábio sobre a morte de Mathias.
+Justificativa do sinal: Confronto.
+Observações: Nenhuma.
+
+Evento 65
+Rocha Fabio - BatalhaoRocha
+Localização na obra: Tropa de Elite 2, de 77:00 a 77:45
+Descrição: Rocha e Fábio discutem as cobranças de Nascimento e Rocha ameaça.
+Justificativa do sinal: Ameaça.
+Observações: Nenhuma.
+
+Evento 66
+Valmir Nascimento 0 SecretariaSeguranca
+Localização na obra: Tropa de Elite 2, de 77:50 a 78:10
+Descrição: Valmir informa que os grampos não serão renovados.
+Justificativa do sinal: Comunicado de serviço.
+Observações: Nenhuma.
+
+Evento 67
+Rosane Nascimento + Restaurante
+Localização na obra: Tropa de Elite 2, de 78:25 a 79:40
+Descrição: Rosane consola e aconselha Nascimento a procurar Rafael.
+Justificativa do sinal: Conselho e preocupação.
+Observações: Nenhuma.
+
+Evento 68
+Nascimento Rafael ? Academia
+Localização na obra: Tropa de Elite 2, de 79:35 a 83:00
+Descrição: Nascimento e Rafael lutam judô e conversam sobre a maconha e sobre ser pai.
+Justificativa do sinal: A conversa tem tensão e também aproximação.
+Observações: Nenhuma.
+
+Evento 69
+Nascimento Valmir ? Telefone
+Localização na obra: Tropa de Elite 2, de 82:10 a 82:45
+Descrição: Nascimento diz a Valmir ao telefone que quer saber quem matou André.
+Justificativa do sinal: Na mesma ligação há discordância e agradecimento.
+Observações: Nome dito na fala. Valmir não aparece.
+
+Evento 70
+Clara EditorJornal 0 Redacao
+Localização na obra: Tropa de Elite 2, de 83:00 a 83:25
+Descrição: Clara pede espaço para a matéria e o editor cobra provas.
+Justificativa do sinal: Conversa de trabalho.
+Observações: Falas inferidas.
+
+Evento 71
+Clara Fotografo + Carro
+Localização na obra: Tropa de Elite 2, de 84:00 a 84:40
+Descrição: Clara e o fotógrafo examinam fotos de armas com brasão raspado.
+Justificativa do sinal: Trabalho conjunto.
+Observações: Interlocutor inferido.
+
+Evento 72
+Clara InformanteTanque ? CasaTanque
+Localização na obra: Tropa de Elite 2, de 86:00 a 86:20
+Descrição: Clara acerta o pagamento com o homem que a recebe.
+Justificativa do sinal: É uma negociação de pagamento ouvida só em parte.
+Observações: Teor parcial.
+
+Evento 73
+Fraga Clara + Telefone
+Localização na obra: Tropa de Elite 2, de 86:25 a 86:55
+Descrição: Clara relata a descoberta e Fraga manda que saia dali.
+Justificativa do sinal: Alerta e preocupação.
+Observações: Fraga confirmado na revisão.
+
+Evento 74
+Rocha InformanteTanque - CasaTanque
+Localização na obra: Tropa de Elite 2, de 86:50 a 87:20
+Descrição: Rocha confronta o homem da casa.
+Justificativa do sinal: Ameaça.
+Observações: Rocha inferido pelo rosto.
+
+Evento 75
+Rosane Fraga ? CasaFraga
+Localização na obra: Tropa de Elite 2, de 87:25 a 87:40
+Descrição: Rosane tenta impedir Fraga de sair e pede que deixe a polícia resolver.
+Justificativa do sinal: Rosane se opõe à saída de Fraga, mas por preocupação com ele.
+Observações: Falas inferidas.
+
+Evento 76
+Rocha Clara - CasaTanque
+Localização na obra: Tropa de Elite 2, de 87:35 a 87:58
+Descrição: Rocha interroga Clara e manda acabar com ela.
+Justificativa do sinal: Ameaça de morte.
+Observações: Rocha confirmado na revisão.
+
+Evento 77
+MilicianoCasa Rocha ? CasaTanque
+Localização na obra: Tropa de Elite 2, de 87:45 a 87:58
+Descrição: Miliciano pede ao chefe para ficar com Clara antes.
+Justificativa do sinal: Os dois são comparsas e o tom entre eles não é claro.
+Observações: Interlocutores inferidos.
+
+Evento 78
+Fraga EditorJornal - Redacao
+Localização na obra: Tropa de Elite 2, de 88:15 a 88:55
+Descrição: Fraga exige que o editor publique o sumiço de Clara e o editor recusa.
+Justificativa do sinal: Discussão.
+Observações: Nenhuma.
+
+Evento 79
+Nascimento Rosane 0 Telefone
+Localização na obra: Tropa de Elite 2, de 92:25 a 92:40
+Descrição: Nascimento deixa recado para Rosane dizendo que a espera no prédio.
+Justificativa do sinal: Aviso.
+Observações: Só a voz de Nascimento.
+
+Evento 80
+Rosane Rafael 0 Carro
+Localização na obra: Tropa de Elite 2, de 92:40 a 93:00
+Descrição: Rosane e Rafael falam sobre a ligação de Nascimento.
+Observações: Teor parcial. falas inferidas.
+
+Evento 81
+Nascimento Rosane + Hospital
+Localização na obra: Tropa de Elite 2, de 93:35 a 94:15
+Descrição: Nascimento e Rosane se abraçam no hospital.
+Justificativa do sinal: Apoio e afeto.
+Observações: Nenhuma.
+
+Evento 82
+Fraga Rosane + Hospital
+Localização na obra: Tropa de Elite 2, de 94:20 a 94:35
+Descrição: Fraga ampara Rosane.
+Justificativa do sinal: Afeto.
+Observações: Nenhuma.
+
+Evento 83
+Nascimento Guaracy - Blitz
+Localização na obra: Tropa de Elite 2, de 94:55 a 95:55
+Descrição: Nascimento agride e ameaça o político parado na blitz.
+Justificativa do sinal: Agressão.
+Observações: Alvo Guaracy confirmado na revisão.
+
+Evento 84
+Fraga Fortunato - Assembleia
+Localização na obra: Tropa de Elite 2, de 96:10 a 96:45
+Descrição: Fraga e Fortunato discutem sobre intimar Nascimento na CPI.
+Justificativa do sinal: Briga.
+Observações: Fortunato confirmado na revisão.
+
+Evento 85
+PresidenteCPI Fortunato - PlenarioCPI
+Localização na obra: Tropa de Elite 2, de 102:25 a 105:15
+Descrição: Presidente da CPI manda Fortunato se calar e ameaça cortar o microfone.
+Justificativa do sinal: Oposição.
+Observações: Quem preside inferido.
+
+Evento 86
+Nascimento PresidenteCPI 0 PlenarioCPI
+Localização na obra: Tropa de Elite 2, de 103:00 a 103:25
+Descrição: Nascimento pede para falar antes das perguntas e é atendido.
+Justificativa do sinal: Protocolar.
+Observações: Nenhuma.
+
+Evento 87
+Nascimento Fraga ? PlenarioCPI
+Localização na obra: Tropa de Elite 2, de 104:40 a 105:00
+Descrição: Nascimento se dirige a Fraga e acusa colegas do deputado.
+Justificativa do sinal: Nascimento critica os colegas de Fraga, e não fica claro se apoia ou ataca o próprio Fraga.
+Observações: Destinatário e tom inferidos.
+
+Evento 88
+Nascimento Fortunato - PlenarioCPI
+Localização na obra: Tropa de Elite 2, de 105:00 a 106:15
+Descrição: Nascimento acusa Fortunato de mandar matar, inclusive André Matias.
+Justificativa do sinal: Acusação direta.
+Observações: Nenhuma.
+
+Evento 89
+Fraga Fortunato - ConselhoEtica
+Localização na obra: Tropa de Elite 2, de 107:15 a 108:00
+Descrição: Fraga acusa o deputado de se eleger com dinheiro da milícia e ele reage.
+Justificativa do sinal: Briga.
+Observações: Fortunato confirmado na revisão.
